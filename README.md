@@ -24,12 +24,9 @@ cd frontend && npm install
 npm run dev                  # http://localhost:3000 (proxies /api → :5001)
 ```
 
-### Default logins (seeded)
+### Logins
 
-| User  | Password   | Role  |
-|-------|------------|-------|
-| admin | Admin@123  | admin |
-| staff | Staff@123  | staff |
+A fresh database is seeded with an `admin` and a `staff` user. Change both passwords before using it with real data.
 
 Public signup is disabled. Create users from **User Management** (admin only).
 
